@@ -4,7 +4,7 @@ Here are few queries that you can execute in IBM Qradar to find IOC from the env
 
 AQL queries:
 
-Queries to find out any of the ip address are connecting to ip address belonging to C2 servers of Sunburst malware.
+**Queries to find out any of the ip address are connecting to ip address belonging to C2 servers of Sunburst malware.**
 
 SELECT * FROM flows 
 WHERE INCIDR('20.140.0.0/15',destinationip) OR (INCIDR('96.31.172.0/24 ',destinationip))
@@ -17,7 +17,7 @@ OR INCIDR('131.228.12.0/22 ',destinationip) OR INCIDR('144.86.226.0/24',destinat
 ) OR INCIDR('144.86.226.0/24',destnationip) OR INCIDR('0.0.0.0/8',destinationip) OR INCIDR('172.16.0.0/12 ',destnationip)
 
 
-Identify beaconing from the ip address of Sunburst
+**Identify beaconing from the ip address of Sunburst**
 
 SELECT sourceip, destinationip,
 UNIQUECOUNT(DATEFORMAT(starttime,'HH')) as 'different hours',
