@@ -19,12 +19,12 @@ OR destinationip='54.215.192.52' OR destinationip='34.203.203.23' OR destination
 OR destinationip='5.252.177.21' OR destinationip='204.188.205.176' OR destinationip='51.89.125.18' OR destinationip='167.114.213.199')
 
 
-Search for IP address for C2:
+**Search for IP address for C2:**
 
 Navigate to Search-->New Search-->Search Parameter-->Source or Destination IP equals any of  :
 [13.59.205.66 or 54.193.127.66 or 54.215.192.52 or 34.203.203.23 or 139.99.115.204 or 5.252.177.25 or 5.252.177.21 or 204.188.205.176 or 51.89.125.18 or 167.114.213.199]
 
-Search for domain name:
+**Search for domain name:**
 
 Navigate to Search-->Quick Filter:
 
