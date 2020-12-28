@@ -1,5 +1,9 @@
 Welcome to the IBM-Qradar-Query-Pack-For-Sunburst wiki!
 
+Reference link for detailed procedure on finding Sunburst:
+
+https://community.ibm.com/community/user/security/blogs/gladys-koskas1/2020/12/18/sunburst-indicator-detection-in-qradar
+
 Here are few queries that you can execute in IBM Qradar to find IOC from the environment on Sunburst:
 
 AQL queries:
